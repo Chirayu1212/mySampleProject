@@ -8,6 +8,7 @@ while guess != secret_number and attempts < 3:
     guess = int(input("Guess between a number 1 to 100: "))
     if guess < 1 or guess > 100:
         print("Invalid input. Try again.")
+        continue
 
     if guess == secret_number:
         print("Congratulations! You guessed the number!")
